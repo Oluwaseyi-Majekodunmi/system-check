@@ -10,3 +10,4 @@ chmod u+x check.sh
 ./check.sh
 
 Built while learning Linux and DevOps.
+Practicing Git, day 5
